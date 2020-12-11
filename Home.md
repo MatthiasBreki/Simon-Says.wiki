@@ -5,3 +5,6 @@ Simon says
 
 
 https://youtu.be/om8YZZjMRcI
+
+ég gerði simon says a bradboard .
+eftir það byrjaði ég á á veroboard gerðinni en hafpi ekki nægann tíma til að klára
